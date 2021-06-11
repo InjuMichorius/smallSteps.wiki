@@ -11,7 +11,8 @@ The post "What is a good frontend developer" on CSS tricks contains a list of in
 **Daine Mawer**
 > Front-End Developers, having learnt HTML, CSS and JS, are forced to take functionality into account when creating user experiences or making sure that the two disciplines work as one from a development perspective. They become all-rounders, having to understand what is actually happening between the AJAX data and the PHP file that’s sending off a mail or returning errors.
 
-All-rounders, Functionality and UX become one
+- All-rounders
+- Functionality and UX become one
 
 ### Egwuenu Gift
 - Skilled knowledge in HTML, CSS and Javascript
