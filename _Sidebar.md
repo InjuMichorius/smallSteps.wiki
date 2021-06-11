@@ -1,7 +1,5 @@
 # Notes
 
-
-
 []()
 
 # Questions
@@ -14,8 +12,8 @@
 
 # Articles
 
-[Coming soon](https://github.com/InjuMichorius/ReadEar/wiki/Roger-Ravelli) 🏃‍♂️
+[Coming soon]()
 
-[Coming soon](https://github.com/InjuMichorius/exclusiveTableDesign/wiki/Screenreader) 👓
+[Coming soon]()
 
-[Coming soon](https://github.com/InjuMichorius/ReadEar/wiki/Remote-testing) 🕹️
+[Coming soon]()
