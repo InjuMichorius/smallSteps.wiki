@@ -3,6 +3,7 @@ The post "What is a good frontend developer" on CSS tricks contains a list of in
 # What makes a good front-end developer according to the css-tricks community?
 
 ### Zell Liew
+> Empathy, code, design and communication
 - Empathy
 - Code
 - Design
