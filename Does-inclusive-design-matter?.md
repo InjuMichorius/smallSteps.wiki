@@ -32,3 +32,4 @@ I'm a frontender, ofcourse I see this as a problem. In my opinion, my job's lite
 I think there are a lot of development companies that are ignoring inclusive design and just go with the flow. If it works for them, it'll work for everyone. Unfortunatly, this is not how it works in the real world. Even if you check everything on the accessibility list, your website still fails to serve everyone. To get the best insights and inspirations, I'd suggest testing on real people that would like to use your services.
 
 # What kind of team would you like to see yourself working in?
+A team that motivates me to become the best version of myself. One that is critical, supportive and constantly evolving. I don't care what race, gender or sexuality. It would be nice to have some diversity, but I don't want to hunt for it. If it's there it's nice, but not a must for me.
