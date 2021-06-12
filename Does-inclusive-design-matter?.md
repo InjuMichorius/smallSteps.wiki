@@ -33,3 +33,7 @@ I think there are a lot of development companies that are ignoring inclusive des
 
 # What kind of team would you like to see yourself working in?
 A team that motivates me to become the best version of myself. One that is critical, supportive and constantly evolving. I don't care what race, gender or sexuality. It would be nice to have some diversity, but I don't want to hunt for it. If it's there it's nice, but not a must for me.
+
+# Sources
+- Fard, A. (2020, 30 juni). On racism and sexism in branding, user interface, and tech. Medium. https://uxdesign.cc/on-racism-and-sexism-in-branding-user-interface-and-tech-337f5ceb7ed5
+- Jansen, F. (2021, 21 februari). Inclusief Design. Inclusief Design. https://inclusief.design/
