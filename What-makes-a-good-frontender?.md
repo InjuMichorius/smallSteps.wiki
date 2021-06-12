@@ -59,3 +59,10 @@ The post [_What is a good frontend developer_](https://css-tricks.com/what-makes
 - Flexible
 - Eager to learn/share
 - Pragmatic approach
+
+# Are there two different types of frontenders?
+
+> The divide is between people who self-identify as a (or have the job title of) front-end developer, yet have divergent skill sets.
+
+- **Technical frontender:** Heavily relies on Javascript
+- **UX-focused frontender:** Prioritises HTML, CSS, design, interaction, patterns and accessibility
