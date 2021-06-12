@@ -76,3 +76,25 @@ The second opinion is critisizing the job descriptions industry. I agree with th
 > I’d love more job descriptions to be more vulnerable and open — let people know what you want to achieve, specify what they’ll be working on, but open it as a growth opportunity for both parties.
 
 # Where did this divide come from?
+Javascript grew amazingly fast and is far from done.
+> It’s everywhere on the front end of websites. The major JavaScript front-end frameworks are seeing explosive growth and dominating job postings. These frameworks are used by loads of teams to power loads of websites. Native JavaScript is evolving quickly as well, which has lots of people excited.
+
+> It powers backends, too. Your site might be powered by or involve a Node.js server. Your build process is likely to be powered by JavaScript.
+
+> Third-party JavaScript powers so many front-end features, from a site’s ad network and analytics to full-blown features like reviews, comments, and related content.
+
+> Concepts like Node-powered cloud functions, storage, and authentication, combined with low-cost and low-effort scalable hosting, have empowered the crap out of JavaScript-focused front-end developers. They can use their skills exclusively to ship entire functional products.
+
+# What does a good frontender mean to me?
+I think a good frontender still needs to master both HTML, CSS and Javascript. The problem with Javascript is the growth. It's powerfullness wasn't recognized a few years ago and now it's so big that people see it as a separate job. To me, mastering these 3 languages are a must. Now let's look at the UX spectrum. In my opinion, anyone who calls themselves a frontender must prioritise user-friendliness and accessibility. It's our job to communicate our service/functionality as best as we can to the user. A good frontender must:
+- Master HTML, CSS and Javascript
+- Have a good understanding of what is possible
+- Attention to detail
+- Thirst for knowledge
+- Critical Thinking
+- Search for improvements and cannot be scared of critique
+
+# What kind of frontender am I?
+I'd put myself in the UX side of the spectrum. I'm very interested in Javascript and I know quite well what's possible, but it doesn't feel like a natural thing for me. When I think about frontend I usually think about UX, because I know how important it is to communicate to the user. I've got a very logical way of thinking, but wouldn't really connect this thought process to code. Rather, I think I have a logical way of processing empathy. It feels natural to think about what the user's context is, almost like I don't even need to do research (which is untrue, assumptions pull you into a bubble).
+
+I also like to push boundaries, not doing everything by the book while not going over the limit. I hate borders and like to snap everyones bubble when possible. This last part also applies to myself, I'd be gratefull if someone gave me a new insight I can work with.
