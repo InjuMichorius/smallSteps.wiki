@@ -1,4 +1,4 @@
-# Minor Web Development
+# Minor WebDev
 ## Questions
 
 [What makes a good frontender?](https://github.com/InjuMichorius/smallSteps/wiki/What-makes-a-good-frontender%3F) 🏆
