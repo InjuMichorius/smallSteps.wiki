@@ -1,4 +1,4 @@
-The post "What is a good frontend developer" on CSS tricks contains a list of interesting people who describe what a frontend developer is. What skills do you think a good frontender should have and what kind of frontender are you? Read Chris Coyer's "The great divide" to answer this question.
+The post [_What is a good frontend developer_](https://css-tricks.com/what-makes-a-good-front-end-developer) on CSS tricks contains a list of interesting people who describe what a frontend developer is. What skills do you think a good frontender should have and what kind of frontender are you? Read Chris Coyer's [_The great divide_](https://css-tricks.com/the-great-divide) to answer this question.
 
 # What makes a good front-end developer according to the css-tricks community?
 
