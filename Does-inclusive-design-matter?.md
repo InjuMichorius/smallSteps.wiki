@@ -2,3 +2,9 @@ You have learned how to create accessible websites. An important starting point 
 
 # Racism and sexism in branding, UI and tech
 > Race, ethnicity, sexuality, and gender are complex topics. For years, the world has been trying to move past certain stereotypes and transcend prejudice. However, as technology and design advance, they uncover more deep-seated, more unconscious biases dwelling in the human mind.
+
+I really dislike this topic, because it's always being rubbed in our face. I know it's important to fight against racism, but why do I have to participate in this? I'll make conscious choices when designing, but does that mean I have to step up for this disadvantaged group? Putting people in boxes is in our nature, so it makes a lot of sense we created some misperceptions about certain groups of people.
+
+Don't get me wrong, I'm not saying racist design doesn't matter nor exist. Racism is a serious problem which some people get confronted by every day. We know it's bad, but it lays very deep in our subconsciousness and sometimes we don't even know it's there. My advice: give it time. Protesting and confronting people is an amazing start. Make awareness, go rule the world, but stop overdoing it. Stop calling everything racism, just because someone of a disadvantaged race is being disadvantaged. It doesn't work that way. For example, the BLM (Black Lives Matter) movement is a good start, but why would you start a protest called "All Lives Matter"? Because it's racist to exclude all white people? Why do people think it's racist to say black people are good at basketball? Isn't that just an observation?
+
+We as designers are in charge of our own landscape. We can literally create the (digital) world. There is an obvious problem in the physical
