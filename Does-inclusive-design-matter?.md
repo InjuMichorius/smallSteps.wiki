@@ -14,3 +14,14 @@ Don't get me wrong, I'm not saying racist design doesn't matter nor exist. Racis
 ![Logo comparison of 6 logo's, woman goes from smelling to bowing](https://github.com/InjuMichorius/smallSteps/blob/main/juliusMeinlLogo.jpg)
 
 We as designers are in charge of our own landscape. We can literally create the (digital) world. There is an obvious problem in the physical world, generalizing certain groups of people unfair. It's not too late for our digital space. Don't let racism enter.
+
+# Inclusief Design
+
+> The Dutch design field isn’t an accurate representation of our society*, but it should be. To make sure everyone has a chance to design and access the world around us. Also, there are benefits to making sure your company and products are inclusive:
+
+- Diversity makes recruitment easier, because it’s valued by people who are looking for a job. – Kim Abreu at Glassdoor
+- It also makes recruitment easier because you’re looking at a larger group of candidates. – Maurice Cherry
+- A diverse team improves creativity and diligence. – Katherine W. Phillips at Scientific American
+- It’s also linked to higher financial returns. – McKinsey
+- More inclusive design solutions work for a broader range of people (which might also mean more users and higher profits). – Maurice Cherry
+- Solutions for the specific needs of a small group of people might be improvements for many; think of curb cuts and closed captions. – Microsoft Design’s Inclusive Design, Disability Science Review
