@@ -1,8 +1,5 @@
-# Notes
-
-[]()
-
-# Questions
+# Minor Web Development
+## Questions
 
 [What makes a good frontender?](https://github.com/InjuMichorius/smallSteps/wiki/What-makes-a-good-frontender%3F) 🏆
 
@@ -10,7 +7,7 @@
 
 [What did I learn?](https://github.com/InjuMichorius/smallSteps/wiki/What-did-I-learn%3F) 🤔
 
-# Articles
+## Articles
 
 [Coming soon]()
 
