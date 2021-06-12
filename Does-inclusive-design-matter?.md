@@ -5,6 +5,12 @@ You have learned how to create accessible websites. An important starting point 
 
 I really dislike this topic, because it's always being rubbed in our face. I know it's important to fight against racism, but why do I have to participate in this? I'll make conscious choices when designing, but does that mean I have to step up for this disadvantaged group? Putting people in boxes is in our nature, so it makes a lot of sense we created some misperceptions about certain groups of people.
 
+> The devices misidentified 19% of words pronounced by white people, and 2% of the sequences were deemed unreadable. The same statistics clock in at 35% and 20% for black people.
+
 Don't get me wrong, I'm not saying racist design doesn't matter nor exist. Racism is a serious problem which some people get confronted by every day. We know it's bad, but it lays very deep in our subconsciousness and sometimes we don't even know it's there. My advice: give it time. Protesting and confronting people is an amazing start. Make awareness, go rule the world, but stop overdoing it. Stop calling everything racism, just because someone of a disadvantaged race is being disadvantaged. It doesn't work that way. For example, the BLM (Black Lives Matter) movement is a good start, but why would you start a protest called "All Lives Matter"? Because it's racist to exclude all white people? Why do people think it's racist to say black people are good at basketball? Isn't that just an observation?
 
-We as designers are in charge of our own landscape. We can literally create the (digital) world. There is an obvious problem in the physical
+> You can notice the sudden transition from the act drinking coffee to the act of bowing with servitude. The new logo (2004) incorporates a slight rotation of the head. However, it’s safe to assume that the designer was more concerned with the balance of the logo, rather than its racist connotation.
+
+![Logo comparison of 6 logo's, woman goes from smelling to bowing](https://github.com/InjuMichorius/smallSteps/blob/main/juliusMeinlLogo.jpg)
+
+We as designers are in charge of our own landscape. We can literally create the (digital) world. There is an obvious problem in the physical world, generalizing certain groups of people unfair. It's not too late for our digital space. Don't let racism enter.
