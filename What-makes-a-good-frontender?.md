@@ -98,3 +98,7 @@ I think a good frontender still needs to master both HTML, CSS and Javascript. T
 I'd put myself in the UX side of the spectrum. I'm very interested in Javascript and I know quite well what's possible, but it doesn't feel like a natural thing for me. When I think about frontend I usually think about UX, because I know how important it is to communicate to the user. I've got a very logical way of thinking, but wouldn't really connect this thought process to code. Rather, I think I have a logical way of processing empathy. It feels natural to think about what the user's context is, almost like I don't even need to do research (which is untrue, assumptions pull you into a bubble).
 
 I also like to push boundaries, not doing everything by the book while not going over the limit. I hate borders and like to snap everyones bubble when possible. This last part also applies to myself, I'd be gratefull if someone gave me a new insight I can work with.
+
+# Sources
+- Coyier, C. (2019, 23 januari). The Great Divide. CSS-Tricks. https://css-tricks.com/the-great-divide/
+- Coyier, C. (2020, 20 april). What makes a good front-end developer? CSS-Tricks. https://css-tricks.com/what-makes-a-good-front-end-developer/
