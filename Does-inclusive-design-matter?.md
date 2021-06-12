@@ -1,3 +1,4 @@
 You have learned how to create accessible websites. An important starting point for a digital designer is to ensure that a website can be used by everyone. Yet many development companies themselves are not 'inclusive'. The tech industry also largely consists of the same types of people and then tests their websites against the same types, resulting in stereotyping, prejudice and biased outcomes. Do you recognize this as a problem? Should this change? What kind of team would you like to see yourself working in? Read the article [_On racism and sexism in branding, user interface, and tech_](https://uxdesign.cc/on-racism-and-sexism-in-branding-user-interface-and-tech-337f5ceb7ed5) and the project [_Working towards a more inclusive design scene in The Netherlands_](https://inclusief.design/) and use this to answer the question.
 
-# Hello world
+# Racism and sexism in branding, UI and tech
+> Race, ethnicity, sexuality, and gender are complex topics. For years, the world has been trying to move past certain stereotypes and transcend prejudice. However, as technology and design advance, they uncover more deep-seated, more unconscious biases dwelling in the human mind.
