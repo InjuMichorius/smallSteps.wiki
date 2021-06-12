@@ -25,3 +25,10 @@ We as designers are in charge of our own landscape. We can literally create the 
 - It’s also linked to higher financial returns. – McKinsey
 - More inclusive design solutions work for a broader range of people (which might also mean more users and higher profits). – Maurice Cherry
 - Solutions for the specific needs of a small group of people might be improvements for many; think of curb cuts and closed captions. – Microsoft Design’s Inclusive Design, Disability Science Review
+
+# Do you recognize this as a problem? Should this change?
+I'm a frontender, ofcourse I see this as a problem. In my opinion, my job's literally about accessibility. And we cannot say this doesn't happen, as we've seen in the first article.
+
+I think there are a lot of development companies that are ignoring inclusive design and just go with the flow. If it works for them, it'll work for everyone. Unfortunatly, this is not how it works in the real world. Even if you check everything on the accessibility list, your website still fails to serve everyone. To get the best insights and inspirations, I'd suggest testing on real people that would like to use your services.
+
+# What kind of team would you like to see yourself working in?
