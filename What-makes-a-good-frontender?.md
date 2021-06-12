@@ -60,9 +60,19 @@ The post [_What is a good frontend developer_](https://css-tricks.com/what-makes
 - Eager to learn/share
 - Pragmatic approach
 
-# Are there two different types of frontenders?
+# Two different types of frontenders?
 
 > The divide is between people who self-identify as a (or have the job title of) front-end developer, yet have divergent skill sets.
 
 - **Technical frontender:** Heavily relies on Javascript
 - **UX-focused frontender:** Prioritises HTML, CSS, design, interaction, patterns and accessibility
+
+The article states multiple opinions about his topic. Below you'll find a blockquote of Steven Davis' opinion. I do not agree with his opinion, because I think the develop world already has enough job titles. Because of it's rapid developments within the landscape, I think it's a bad idea to come up with a job title for every new technique or thought progress.
+
+>I think we need to move away from the term myself. We should split into UX Engineers and JavaScript Engineers. They are different mindsets. Most people are not amazing at both JavaScript and CSS. Let UX Engineers work closely with UX/Design to create great designs, interactions, prototypes, etc. and let JavaScript Engineers handle all the data parts. So sick of being great at CSS but being forced into JavaScript. I’m not a programmer! -Steven Davis
+
+The second opinion is critisizing the job descriptions industry. I agree with this opinion, most job descriptions are very vague and explain nothing. I do have to say that most people don't really know what they want or need, or what frontend means in general.
+
+> I’d love more job descriptions to be more vulnerable and open — let people know what you want to achieve, specify what they’ll be working on, but open it as a growth opportunity for both parties.
+
+# Where did this divide come from?
