@@ -19,4 +19,4 @@ Browser Technologies was one of the hardest courses in my opnion. To create a we
 I really had a lot of fun in this course. You're actually designing for someone with a visual condition, who you can test and ask questions. This course showed me how important it is to test your application. Most designers judge interfaces before testing them on their group of interest. The testing helped with removing certain assumptions we had. It's also a big eye opener to see how badly accessible the internet still is.
 
 ## Realtime Web
-The only thing I can say about this course, is that it was WAY too hard for me. I struggled the first week and after the second, I decided to quit. Next year maybe.
+The only thing I can say about this course, is that it was WAY too hard for me. I struggled the first week and after the second, I decided to quit. Better luck next year!
