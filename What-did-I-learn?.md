@@ -1,6 +1,8 @@
 In the different courses you've followed, techniques and working methods were discussed that a "real" frontender does: prototyping, experimenting, complex code, simple code, researching, testing, reading, documenting, and a lot of HTML, CSS and JS , on the client and on the server. Which topics have impressed you the most? A guest speaker or a assignment? An insight during a Discord session with one of the student assistants? Write per subject what you've learned and what you take with you as a frontender.
 
 # Which topics impressed me the most?
+The minor has given me more confidence in my own coding skills. It was difficult and certainly almost impossible in this situation (Covid-19), but I am very happy with all the help I received from the student-assistants and teachers. The minor motivated me to start working on github projects in my spare time and to experiment with new techniques. Thanks to the minor I know what kind of frontender I am, where my strenghts lays and where I can improve. I'm looking forwards to becoming a visual frontender!
+
 
 # What I've learned and take with me as a frontender
 ## Web Apps from Scratch
