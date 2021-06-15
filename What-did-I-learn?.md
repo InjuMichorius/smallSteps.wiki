@@ -13,9 +13,10 @@ CSS to the Rescue really opened my eyes. I knew you could do a lot with css only
 Progressive Web Apps is an extension of WAFS, exept you write the code server-sided. This caused me to switch completely. I was used to writing vanilla code and now we were dealing with nodejs git and npm. In the end this all went well and now I prefer to write server-sided, because I see the advantage of all handy available npm packages. I also think server-side gives you a heard start, because a lot of problems get solved by nodejs. The greatest thing I learned this course was the service worker, I really like attention to detail and UX.
 
 ## Browser Technologies
-
+Browser Technologies was one of the hardest courses in my opnion. To create a website that is accessible for everyone to use, you'll need to put in a lot of thought. I think I spend the most time on this course, because this was one of my favourites. I wanted to create a website anyone can use, even if you've only got HTML enabled. The most important skill I leanred was to build your interface in layers, so it makes sense once you remove a layer. The end result must be the best experience a user can have.
 
 ## Human Centred Design
-
+I really had a lot of fun in this course. You're actually designing for someone with a visual condition, who you can test and ask questions. This course showed me how important it is to test your application. Most designers judge interfaces before testing them on their group of interest. The testing helped with removing certain assumptions we had. It's also a big eye opener to see how badly accessible the internet still is.
 
 ## Realtime Web
+The only thing I can say about this course, is that it was WAY too hard for me. I struggled the first week and after the second, I decided to quit. Next year maybe.
