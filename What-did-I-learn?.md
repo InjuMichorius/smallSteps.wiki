@@ -10,6 +10,12 @@ We started our minor Web Development off with the course Web Apps from Scratch. 
 CSS to the Rescue really opened my eyes. I knew you could do a lot with css only, but I discovered techniques that are usefull for my future projects. I'm a very visual oriented frontender, so I liked this course. The teachers really gave me inspiration to have more fun with interfaces, instead of going for the same boring thing everytime. They motivated my creativity and I will definatly experiment more with interfaces in the future. I'll also make sure to add a dark-mode and print-style-sheet to websites, since it's very usefull for accessibility reasons.
 
 ## Progressive Web Apps
+Progressive Web Apps is an extension of WAFS, exept you write the code server-sided. This caused me to switch completely. I was used to writing vanilla code and now we were dealing with nodejs git and npm. In the end this all went well and now I prefer to write server-sided, because I see the advantage of all handy available npm packages. I also think server-side gives you a heard start, because a lot of problems get solved by nodejs. The greatest thing I learned this course was the service worker, I really like attention to detail and UX.
+
 ## Browser Technologies
+
+
 ## Human Centred Design
+
+
 ## Realtime Web
