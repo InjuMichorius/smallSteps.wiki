@@ -5,7 +5,9 @@ In the different courses you've followed, techniques and working methods were di
 # What I've learned and take with me as a frontender
 ## Web Apps from Scratch
 We started our minor Web Development off with the course Web Apps from Scratch. This was a very good starting point in my opinion, because it focuses on vanilla Javascript. This is where my coding skills were refreshed and I started learning more about the basics of Javascript. The most useful thing I learned was giving my project a solid structure to build on. Splitting modules, giving good recognisable names and writing clear vanilla js code. By starting off with the basics, I got more confidence in the future courses.
+
 [Link to website](https://injumichorius.github.io/Filmaholic/)
+
 [Link to repo](https://github.com/InjuMichorius/Filmaholic)
 
 ## CSS to the Rescue
