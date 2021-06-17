@@ -52,11 +52,55 @@ Let's take a huge leap. It's becoming painfully clear how bad CSS supports form 
 ```CSS
 :not(:focus):not(:placeholder-shown):invalid
 ```
+
 # Javascript validation
+Last but most definitely not least, Javascript. Javascript gives you the most options when it comes to form validation. When Javascript was invented, it's main purpose was form validation.
 
+To validate with Javascript, we're going to need a lot of if-else statements. This allows us to give the user feedback for every error he/she can occur:
 
+```Javascript
+<script type = "text/javascript">
+   <!--
+      // Form validation code will come here.
+      function validate() {
+      
+         if( document.myForm.Name.value == "" ) {
+            alert( "Please provide your name!" );
+            document.myForm.Name.focus() ;
+            return false;
+         }
+         if( document.myForm.EMail.value == "" ) {
+            alert( "Please provide your Email!" );
+            document.myForm.EMail.focus() ;
+            return false;
+         }
+         if( document.myForm.Zip.value == "" || isNaN( document.myForm.Zip.value ) ||
+            document.myForm.Zip.value.length != 5 ) {
+            
+            alert( "Please provide a zip in the format #####." );
+            document.myForm.Zip.focus() ;
+            return false;
+         }
+         if( document.myForm.Country.value == "-1" ) {
+            alert( "Please provide your country!" );
+            return false;
+         }
+         return( true );
+      }
+   //-->
+</script>
+```
 
+Another way to validate with Javascript is to use the pattern attribute again. This time, we'll ask if the user input does not match the pattern. We can code this by:
+```Javascript
+if (!/[A-zÀ-ž\- ]+/.test(studentName.value)) {
+        messages.push('Studentname can only contain characters')
+    } else {
+        hint.innerText = ''
+    }
+```
 
 # Sources
 - Mahjoub, S. (2019, 26 december). Form Validation Made Easy - sharenowTech. Medium. https://medium.com/sharenowtech/form-validation-made-easy-eb9c0fafda1
 - Koch, P. (2018, 11 april). Native form validation — part 1 - Samsung Internet Developers. Medium. https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
+- JavaScript - Form Validation - Tutorialspoint. (2019). Tutorialspoint. https://www.tutorialspoint.com/javascript/javascript_form_validations.htm
