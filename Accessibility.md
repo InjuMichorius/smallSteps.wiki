@@ -28,4 +28,5 @@ One thing that really annoyed me was this sentence (translated): "below you'll *
 
 # Sources
 - McCarty, D. (2021, 15 juni). Understanding Accessibility Guidelines for Web and Mobile Applications | Gavant Software. Medium. https://medium.com/gavant-software/understanding-accessibility-guidelines-for-web-and-mobile-applications-715def9bdb86
-- 
+- Martinez, J. (2021, 15 juni). Listening to my screen read - UX Collective. Medium. https://uxdesign.cc/listening-to-my-screen-read-78e5cfdc4d92
+- Pavlovic, P. (2021, 4 juni). Designing an inclusive and accessible product - Bootcamp. Medium. https://bootcamp.uxdesign.cc/designing-an-inclusive-and-accessible-product-67809ad3ff73
