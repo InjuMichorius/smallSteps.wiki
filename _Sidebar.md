@@ -11,6 +11,6 @@
 
 [Form validation in layers](https://github.com/InjuMichorius/smallSteps/wiki/Form-validation-in-layers) ✔️
 
-[Coming soon]()
+[Accessibility](https://github.com/InjuMichorius/smallSteps/wiki/Accessibility) ⌨️
 
 [Coming soon]()
