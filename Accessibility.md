@@ -4,4 +4,5 @@ In this article, I will discuss the general idea of accessibility and its purpos
 Accessibility means designing web content so that all users regardless of physical, situational, or socio-economic restrictions can access and use the software successfully. This means the functional layer is working for the specific person. Without accessibility accommodations, individuals with blindness, deafness, or cognitive limitations may find it impossible to access and utilize web content. Accessibility ensures a broader audience and makes it easier to use for these people.
 
 #  Web Content Accessibility Guidelines (WCAG)
-
+Making web content accessible to all users across all user agents. While it is not possible to cover every situation for every person, the concept of accessibility has the goal of trying to maximize the number of users that can successfully interact with web content.
+> Four Principles compose the foundation of WCAG. Each individual principle then comprises several guidelines, 13 in all. These guidelines, in turn, are further divided into a total of 78 testable success criteria. Even more, some success criteria have multiple conditions that come into play. Finally, each success criterion is assigned A through AAA — lowest to highest — to identify the level of conformance.
