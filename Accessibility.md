@@ -10,3 +10,6 @@ Making web content accessible to all users across all user agents. While it is n
 - **Understandable.** Information and the operation of the user interface must be understandable.
 - **Robust.** Content must be robust enough that it can be interpreted by a wide variety of user agents, including assistive technologies.
 > Four Principles compose the foundation of WCAG. Each individual principle then comprises several guidelines, 13 in all. These guidelines, in turn, are further divided into a total of 78 testable success criteria. Even more, some success criteria have multiple conditions that come into play. Finally, each success criterion is assigned A through AAA — lowest to highest — to identify the level of conformance.
+
+# Lighthouse
+Chrome gets more in depth with accessibility conformance with Lighthouse. Under the Categories heading, there is a checkbox for Accessibility that ensures the audit will look for accessibility issues on the currently focused page. Under the Device heading, you can choose between desktop and mobile to make sure the web pages you plan to review conform for both environments. When ready, click the Generate report button. Lighthouse will run through a series of tests to evaluate the accessibility of the page. Once complete, an Accessibility report will be generated.
