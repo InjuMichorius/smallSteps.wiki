@@ -5,4 +5,8 @@ Accessibility means designing web content so that all users regardless of physic
 
 #  Web Content Accessibility Guidelines (WCAG)
 Making web content accessible to all users across all user agents. While it is not possible to cover every situation for every person, the concept of accessibility has the goal of trying to maximize the number of users that can successfully interact with web content.
+- Perceivable
+- Operable
+- Understandable
+- Robust
 > Four Principles compose the foundation of WCAG. Each individual principle then comprises several guidelines, 13 in all. These guidelines, in turn, are further divided into a total of 78 testable success criteria. Even more, some success criteria have multiple conditions that come into play. Finally, each success criterion is assigned A through AAA — lowest to highest — to identify the level of conformance.
