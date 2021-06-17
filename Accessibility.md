@@ -13,3 +13,19 @@ Making web content accessible to all users across all user agents. While it is n
 
 # Lighthouse
 Chrome gets more in depth with accessibility conformance with Lighthouse. Under the Categories heading, there is a checkbox for Accessibility that ensures the audit will look for accessibility issues on the currently focused page. Under the Device heading, you can choose between desktop and mobile to make sure the web pages you plan to review conform for both environments. When ready, click the Generate report button. Lighthouse will run through a series of tests to evaluate the accessibility of the page. Once complete, an Accessibility report will be generated.
+
+# Screenreaders
+I decided to look into the default screenreader on my windows machine. To make the test valid I blindfolded myself and went through the manual. It was hard getting used to a very boring voice that tells me something I could see if I wanted to, but for research I'm prepared to do anything!
+
+![Picture that shows the default screenreader manual. First step](https://github.com/InjuMichorius/NewSight/blob/master/public/img/documentatie/screenreaderManual.JPG)
+
+I was actually suprised at how well the manual went through the explanation. The screenreader has a "screenreader button" which is either _CAPS LK_ or _INS_. Combining one of these keys with another key will give you certain commmands. For example, if you want to turn on the screenreader you can press **Windows** + **CTRL** + **Enter**. Microsoft has a whole page filled with commands like this:
+https://dequeuniversity.com/screenreaders/narrator-keyboard-shortcuts#narrator-basics
+
+![Picture that shows the default screenreader manual. Later step that says: "below you'll see one line"](https://github.com/InjuMichorius/NewSight/blob/master/public/img/documentatie/screenreaderManual2.JPG)
+
+One thing that really annoyed me was this sentence (translated): "below you'll **see** one line". What do you mean see? I'm blind!
+
+# Sources
+- McCarty, D. (2021, 15 juni). Understanding Accessibility Guidelines for Web and Mobile Applications | Gavant Software. Medium. https://medium.com/gavant-software/understanding-accessibility-guidelines-for-web-and-mobile-applications-715def9bdb86
+- 
