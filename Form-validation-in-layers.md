@@ -1,7 +1,7 @@
 In this article, I would like to discuss what options we have as frontenders to implement form validation on the web.
 Most web applications have forms to communicate data between customers and businesses. Frontend developers are always challenged by fancy designs, with complex validation rules while preserving a good user experience.
 
-# HTML5 validation
+# HTML validation
 
 To begin, we'll be looking at the default html validation options. What can we do to start making our forms more optimized? Most HTML validation options can be used by adding an attribute. For exmaple:
 - **id** To connect the input element with a label
@@ -43,9 +43,20 @@ It is important to note, that the user has no idea what he/she needs to do. The 
 </form>
 ```
 
-Basicly, if you want to validate in HTML, your form needs to be semanticly correct
+Basicly, if you want to validate in HTML, your form needs to be as semanticly correct as possible.
 
 # CSS validation
+It's very hard to validate forms using CSS in a UX-friendly way. Ofcourse, we've got our pseudo-elements :valid and :invalid, but what if we make an input required? The input element will say it's value is invalid by default, which is bad UX. An interesting selector we could use is  :invalid:not(:focus). This will only apply our valid/invalid styling when the user is not focused on the input. It still gives us bad UX when combining this with a required input field, but it's a step in the right direction.
+
+Let's take a huge leap. It's becoming painfully clear how bad CSS supports form validation. What can we do? We could use this ridiculous selector written by Krijn. It fixes our problem with required fields, by using the placeholder element. The styling only happends when the placeholder is gone and the user is not focused on the element. Brilliant!
+```CSS
+:not(:focus):not(:placeholder-shown):invalid
+```
+# Javascript validation
+
+
+
+
 # Sources
 - Mahjoub, S. (2019, 26 december). Form Validation Made Easy - sharenowTech. Medium. https://medium.com/sharenowtech/form-validation-made-easy-eb9c0fafda1
 - Koch, P. (2018, 11 april). Native form validation — part 1 - Samsung Internet Developers. Medium. https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
