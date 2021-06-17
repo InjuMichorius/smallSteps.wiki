@@ -17,4 +17,32 @@ Another way you can make a form more complete is by adding elements like:
 - label
 - input
 
+It is important to note, that the user has no idea what he/she needs to do. The only hint is the placeholder/label, which gives some indication of what to fill in. The title should tell the user what went wrong or what the requirements are, which is nice but too late. Make sure your users know what to do, so they don't make a mistake they didn't know exist. You could put a hint for the user to tell them :)
+
+```HTML
+<form action="/" method="POST" id="student" id="student">
+            <fieldset>
+                <legend>What is your name?</legend>
+                <label for="studentName">
+                    <span class="input-name">Student name</span>
+                    <input type="text" id="studentName" name="studentName" placeholder="John"
+                        title="Studentname must be at least 2 characters long and can not contain numbers or symbols."
+                        pattern="[A-zÀ-ž\- ]+" required>
+                </label>
+                <span">Studentname must be at least 2 characters long and can not contain numbers or symbols.</span>
+            </fieldset>
+
+            <fieldset>
+                <label for="studentNumber">
+                    <legend class="account-legend">What is your student number?</legend>
+                    <span class="input-name">Student number</span>
+                    <input type="text" id="studentNumber" name="studentNumber" placeholder="500804843"
+                        title="Student number must be 9 characters long." pattern="[0-9]{9}" required>
+                </label>
+                <span>Studentnumber can only be numbers and must be 9 numbers long</span>
+            </fieldset>
+            <input type="submit" form="student" value="Start surveys" id="submit">
+        </form>
+```
+
 Basicly, if you want to validate in HTML, your form needs to be semanticly correct
