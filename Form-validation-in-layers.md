@@ -44,3 +44,7 @@ It is important to note, that the user has no idea what he/she needs to do. The 
 ```
 
 Basicly, if you want to validate in HTML, your form needs to be semanticly correct
+
+# CSS validation
+# Sources
+- Mahjoub, S. (2019, 26 december). Form Validation Made Easy - sharenowTech. Medium. https://medium.com/sharenowtech/form-validation-made-easy-eb9c0fafda1
