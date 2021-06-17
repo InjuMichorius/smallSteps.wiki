@@ -13,4 +13,4 @@
 
 [Accessibility](https://github.com/InjuMichorius/smallSteps/wiki/Accessibility) 👨‍🦽
 
-[Coming soon]()
+[Imposter syndrome](https://github.com/InjuMichorius/smallSteps/wiki/Imposter-syndrome) 👥
