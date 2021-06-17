@@ -9,7 +9,7 @@
 
 ## Articles
 
-[Form validation in layers](https://github.com/InjuMichorius/smallSteps/wiki/Form-validation-in-layers)
+[Form validation in layers](https://github.com/InjuMichorius/smallSteps/wiki/Form-validation-in-layers) ✔️
 
 [Coming soon]()
 
